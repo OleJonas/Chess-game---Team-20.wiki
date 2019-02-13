@@ -1,5 +1,5 @@
 **1. Startup-process **
-*  [Taskdescription](Taskdescription)
+*  [Taskdescription]()
 *  [Possible games we can make](Possible-games)
-*  [Thoughts about what and how](thoughts)
-*  [Useful links](usefullinks)
+*  [Thoughts about what and how]()
+*  [Useful links]()
