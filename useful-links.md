@@ -8,4 +8,4 @@
 
 **COmmunication platforms**
 
-[Slack - for messages to Nils or Grethe](https://su1-2019.slack.com/messages) ([Register](https://join.slack.com/t/su1-2019/shared_invite/enQtNTQ5NzMzOTQ2Njc5LWZlOTRlZTk2YTU5MWYzOWNkYzhhZjNjMDhiODZlYjZmNGMyMjgzOTBiZjNjMzU3ODQ1Yjc5Y2E3OGFhNjUwNGQ))
+*  [Slack - for messages to Nils or Grethe](https://su1-2019.slack.com/messages) ([Register](https://join.slack.com/t/su1-2019/shared_invite/enQtNTQ5NzMzOTQ2Njc5LWZlOTRlZTk2YTU5MWYzOWNkYzhhZjNjMDhiODZlYjZmNGMyMjgzOTBiZjNjMzU3ODQ1Yjc5Y2E3OGFhNjUwNGQ))
