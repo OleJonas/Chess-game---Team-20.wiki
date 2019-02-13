@@ -1,4 +1,4 @@
-[Linken til Balsamiq (Wireframetool)](https://balsamiq.com/products/mockups/)
+[Link to Balsamiq (Wireframetool)](https://balsamiq.com/products/mockups/)
 
 **License**
 
