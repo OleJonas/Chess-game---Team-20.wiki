@@ -1,5 +1,5 @@
-**1. Tankeprosess**
-*  [Oppgavebeskrivelse](oppgavebeskrivelse)
-*  [Spill vi kan lage](spill-vi-kan-lage)
-*  [Tanker om hva og hvordan](tanker-om-hva-og-hvordan)
-*  [Nyttige lenker](nyttige-lenker)
+**1. Startup-process **
+*  [Taskdescription](Taskdescription)
+*  [Possible games we can make](Possible-games)
+*  [Thoughts about what and how](thoughts)
+*  [Useful links](usefullinks)
