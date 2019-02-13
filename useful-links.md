@@ -1,3 +1,11 @@
+**General**
+
 *  [Blackboard projectfolder](https://ntnu.blackboard.com/webapps/blackboard/content/listContent.jsp?course_id=_12239_1&content_id=_541627_1)
+
+**Tools**
+
 *  [Balsamiq-setup (Wireframetool)](balsamiq-setup)
-*  [Slack - for messages to Nils or Grethe](https://su1-2019.slack.com/messages) ([Register](https://join.slack.com/t/su1-2019/shared_invite/enQtNTQ5NzMzOTQ2Njc5LWZlOTRlZTk2YTU5MWYzOWNkYzhhZjNjMDhiODZlYjZmNGMyMjgzOTBiZjNjMzU3ODQ1Yjc5Y2E3OGFhNjUwNGQ))
+
+**COmmunication platforms**
+
+[Slack - for messages to Nils or Grethe](https://su1-2019.slack.com/messages) ([Register](https://join.slack.com/t/su1-2019/shared_invite/enQtNTQ5NzMzOTQ2Njc5LWZlOTRlZTk2YTU5MWYzOWNkYzhhZjNjMDhiODZlYjZmNGMyMjgzOTBiZjNjMzU3ODQ1Yjc5Y2E3OGFhNjUwNGQ))
