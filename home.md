@@ -4,20 +4,19 @@ This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Hå
 * [Vision Document](Vision Document)
 
 **Requirements**
-* Wireframes
-* Sequence diagrams
-* Domain model
-* Use-Case diagrams
-  * Use-Case 1
-  * Use-Case 2
+* [Wireframes](Wireframes)
+* [Sequence diagrams](Sequence diagrams)
+* [Domain model](Domain model)
+* [Use-Case diagrams](Use-Case diagrams)
+  * [Use-Case 1](Use-Case 1)
+  * [Use-Case 2](Use-Case 2)
 
 **System**
-* Project Structure
-* Class diagram
-* Database model
-* Source Code
-* Installation manual
-* User manual
-
+* [Project Structure](Project Structure)
+* [Class diagram](Class diagram)
+* [Database model](Database model)
+* [Source Code](Source Code)
+* [Installation manual](Installation manual)
+* [User manual](User manual)
 
 
