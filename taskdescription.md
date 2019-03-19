@@ -1,1 +1,0 @@
-The link to the taskdescription: [Blackboard](https://ntnu.blackboard.com/webapps/blackboard/execute/content/file?cmd=view&content_id=_541629_1&course_id=_12239_1&launch_in_new=true)
