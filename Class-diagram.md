@@ -1,1 +1,1 @@
-Site under construction
+{{image.png}}
