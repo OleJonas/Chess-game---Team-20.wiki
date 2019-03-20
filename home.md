@@ -1,20 +1,20 @@
 This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Håvard Markhus, Kjerand Evje, Martin Johannes Nilsen, Ole Jonas Liahagen and Tobias Meyer Andersen. We aim high, and want to offer one of the best Chess-games on the market today. Below you will find an overview of our documentation. 
 
 **Documents**
-* [Vision Document](Vision Document)
+* [Vision Document](Documents/Vision Document)
 
 **Requirements**
-* [Wireframes](Wireframes)
-* [Sequence diagrams](Sequence diagrams)
-* [Domain model](Domain model)
-* [Use Case diagrams](Use-Case diagrams)
+* [Wireframes](Requirements/Wireframes)
+* [Sequence diagrams](Requirements/Sequence diagrams)
+* [Domain model](Requirements/Domain model)
+* [Use Case diagrams](Requirements/Use-Case diagrams)
 
 **System**
-* [Project Structure](Project Structure)
-* [Class diagram](Class diagram)
-* [Database model](Database model)
-* [Source Code](Source Code)
-* [Installation manual](Installation manual)
-* [User manual](User manual)
+* [Project Structure](System/Project Structure)
+* [Class diagram](System/Class diagram)
+* [Database model](System/Database model)
+* [Source Code](System/Source Code)
+* [Installation manual](System/Installation manual)
+* [User manual](System/User manual)
 
 
