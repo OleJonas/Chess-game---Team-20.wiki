@@ -8,7 +8,6 @@ This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Hå
 * [Sequence diagrams](Sequence diagrams)
 * [Domain model](Domain model)
 * [Use Case diagrams](Use-Case diagrams)
-  * Use Case 1
 
 **System**
 * [Project Structure](Project Structure)
