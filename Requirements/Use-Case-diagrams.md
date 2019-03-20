@@ -1,5 +1,5 @@
 List of Use-Case diagrams:
-* [Use-Case diagram 1](#Use Case diagrams/Use Case diagram 1)
+* [Use-Case diagram 1](#Use Case diagram 1)
 * ssss
 
 
@@ -13,11 +13,6 @@ List of Use-Case diagrams:
 
 
 
-
-
-
-
----
 
 
 
