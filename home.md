@@ -17,4 +17,8 @@ This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Hå
 * [Installation manual](System/Installation manual)
 * [User manual](System/User manual)
 
+---
+
+![Skjermbilde_2019-03-19_kl._14.22.58](uploads/d3f8a4b3ff7f012b9b9ce1f0472e96fe/Skjermbilde_2019-03-19_kl._14.22.58.png)
+
 
