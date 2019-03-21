@@ -1,3 +1,6 @@
+File: [ChessProjectWireframe.bmpr](uploads/2def3e0c2f7458d99400ca2b29c92b7e/ChessProjectWireframe.bmpr)
+
+---
 **Login**
 ![Wireframe1](uploads/cdfc2f8265cecc626e07f50142de45f6/Wireframe1.png)
 ---
