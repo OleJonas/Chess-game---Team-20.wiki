@@ -1,2 +1,6 @@
-**Class diagram for Chess Game**
-![54728312_2327441824155411_8190051932488859648_n](uploads/002601314f97016615b8d05288500244/54728312_2327441824155411_8190051932488859648_n.jpg)
+File: [KlasseDiagram_Game.uxf](uploads/f7fbf7ca7e4ecd47f4f36e4f0d6f5eef/KlasseDiagram_Game.uxf)
+
+---
+
+**Class diagram**
+![Klassediagram](uploads/24978d0b7aa519562fbda692519f5711/Klassediagram.png)
