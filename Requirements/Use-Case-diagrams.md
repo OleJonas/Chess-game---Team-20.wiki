@@ -12,7 +12,7 @@ File: [GameplayUseCase.uxf](uploads/9d3a3f1deda9db2c05adbd210b6fdb5a/GameplayUse
 ![GameplayUseCasePicture](uploads/0b681f1ccc78512293bce0119caa7062/GameplayUseCasePicture.PNG)
 
 ---
-**Main Menu***
+**Main Menu**
 
 File: [MainMenuUseCase.uxf](uploads/11c7f293168e74c40d850fa5de13abaf/MainMenuUseCase.uxf)
 
