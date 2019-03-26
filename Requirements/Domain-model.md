@@ -1,2 +1,6 @@
-Domain model
+File: [Domenemodell.uxf](uploads/dc72524626ce11538086d8992d3a4a48/Domenemodell.uxf)
+
+---
+
+**Domain model**
 ![54367040_2062704654027703_54302641617895424_n](uploads/119b6bdd74cb4bf34376cbcf8c809d30/54367040_2062704654027703_54302641617895424_n.png)
