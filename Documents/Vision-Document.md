@@ -1,4 +1,4 @@
-File: insert file here
+File: ![Temporary File](uploads/7c671161b97a04374ca340c9ab6093f8/Skjermbilde_2019-03-26_kl._13.45.19.png)
 ---
 **Vision Document**
 
