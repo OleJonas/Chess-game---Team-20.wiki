@@ -1,4 +1,4 @@
-File: [KlasseDiagram.uxf](uploads/f7fbf7ca7e4ecd47f4f36e4f0d6f5eef/KlasseDiagram_Game.uxf)
+File: [ClassDiagram.uxf](uploads/f7fbf7ca7e4ecd47f4f36e4f0d6f5eef/KlasseDiagram_Game.uxf)
 
 ---
 
