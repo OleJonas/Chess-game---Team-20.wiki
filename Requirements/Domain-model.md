@@ -1,6 +1,6 @@
-File: 
+File: [Domain.uxf](uploads/93562688c5cefed382375da11f8d3ffa/Domain.uxf)
 
 ---
 
 **Domain model**
-[Last ned](https://doc-04-5c-docs.googleusercontent.com/docs/securesc/0sac1e9oho1vjtrm3mb2dfvh32kqunln/89mijqgk4nfknk30q6n6321kio7jjtcd/1554724800000/12558070546651108127/13323897993662608420/1BlZHTV4DCUBWkOYt2ig2HLD12Lm2CfmC?e=download)
+![domainModel](uploads/73d1f0540a360b4725e6e0bf98bd3a74/domainModel.png)
