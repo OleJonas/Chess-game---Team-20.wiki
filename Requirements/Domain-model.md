@@ -1,4 +1,4 @@
-File: [DomainModel.uxf](uploads/dc72524626ce11538086d8992d3a4a48/Domenemodell.uxf)
+File: 
 
 ---
 
