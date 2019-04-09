@@ -32,13 +32,7 @@ with the following attachments:
 
 ---
 
-**Description of each part**
-
-dsdasdsa
-
----
-
-In addition:
+**In addition:**
 
 ![Skjermbilde_2019-04-09_kl._10.06.16](uploads/1f561e839b7aa97a036e63de72b2a2f4/Skjermbilde_2019-04-09_kl._10.06.16.png)
 
