@@ -14,4 +14,4 @@
 
 **Tests:**
 
-- Has two classes for JUnit tests for the classes in the "Game" package.
+- Has two classes for JUnit tests that test the main logic involved in the game. This logic lies in the "Game" package.
