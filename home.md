@@ -19,7 +19,7 @@ This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Hå
 
 ---
 
-**What are to be delivered?**
+**What is to be delivered?**
 
 Main Report
 with the following attachments:
