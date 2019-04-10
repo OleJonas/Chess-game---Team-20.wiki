@@ -1,4 +1,4 @@
- Our project's source code is split up into four different packages:
+ Our projects source code is split up into four different packages:
  
 **Database:**
  
