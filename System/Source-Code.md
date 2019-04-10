@@ -1,1 +1,1 @@
-Site under construction
+[JavaDoc for Recess Chess](http://folk.ntnu.no/dilawarm/)
