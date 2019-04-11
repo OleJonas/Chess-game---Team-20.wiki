@@ -1,4 +1,9 @@
- Our projects source code is split up into four different packages:
+**Libraries used**
+- HikariCP: Library allowing for connection-pooling. Made by Brett Woolridge: https://brettwooldridge.github.io/HikariCP/ 
+- JDBC: Java Database Connectivity, library for communicating with database.
+- JUnit: Library for unit-testing.
+ 
+**Our projects source code is split up into four different packages:**
  
 **Database:**
  
