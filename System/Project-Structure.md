@@ -15,7 +15,7 @@
 
 **GUI:**
 
-- Contains classes that create and show items and interactives on the application window and uses the classes from the previous folders to operate. The package uses the JavaFX library to create the GUI. GUI is split into three packages and one "Main" class for the entire application; GameScene, LoginScreen and MainScene.
+- Contains classes that create and show items and interactives on the application window and uses the classes from the previous folders to operate. The package uses the JavaFX library to create the GUI. GUI is split into three packages: GameScene, LoginScreen and MainScene. This package also contains the class "Main" which calls main() to start the entire program.
 
 **Tests:**
 
