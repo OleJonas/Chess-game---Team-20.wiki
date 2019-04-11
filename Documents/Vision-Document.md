@@ -1,5 +1,5 @@
 **Vision Document**
 ---
-File: [Vision_Document.docx](uploads/b7211efff04a6adfafa10cd0bac8e149/Vision_Document.docx)
+[Vision_Document.pdf](uploads/e03151dc72913fd3733c25c58bcb4fff/Vision_Document.pdf)
 ---
 
