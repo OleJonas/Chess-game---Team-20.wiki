@@ -1,5 +1,5 @@
 Please review the following document for installation instructions:
 ---
-File: [InstallationGuide.pdf](uploads/041e889673fe29f4b892620320cc0799/InstallationGuide-3.pdf)
+File: [InstallationGuide.pdf](uploads/c28d63b877ac0afbbb1173fbc511948d/InstallationGuide.pdf)
 
 ---
