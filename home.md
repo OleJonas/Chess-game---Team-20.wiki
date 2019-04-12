@@ -19,22 +19,7 @@ This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Hå
 
 ---
 
-**What is to be delivered?**
 
-Main Report
-with the following attachments:
-* Collaboration agreement
-* Project plan with the schedule in the form of a Gantt chart
-* Timesheets with status reports for each team member
-* Meeting invitations and minutes
-* Vision document
-* Link to this GitLab
-
----
-
-**In addition:**
-
-![Skjermbilde_2019-04-09_kl._10.06.16](uploads/1f561e839b7aa97a036e63de72b2a2f4/Skjermbilde_2019-04-09_kl._10.06.16.png)
 
 
 
