@@ -4,4 +4,4 @@ File: [InstallationGuide.pdf](uploads/570c212f56acb846adbbb6fd240f3924/Installat
 
 ---
 
-Download the .jar from [here](../tree/master/blob/master/Team20Game/Team20Game.jar)
+Download the .jar from [here](Team20Game/Team20Game.jar)
