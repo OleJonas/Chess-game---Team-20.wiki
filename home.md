@@ -1,5 +1,7 @@
 This is the WikiPage for Team20, consisting of team members Dilawar Mahmood, Håvard Markhus, Kjerand Evje, Martin Johannes Nilsen, Ole Jonas Liahagen and Tobias Meyer Andersen. Below you will find an overview of our documentation. 
 
+THIS PAGE WAS NOT PROPERLY IMPORTED. FILES ARE NOT UPLOADED, BUT LINKS STILL WORK. WILL FIX IN THE FUTURE
+
 **Documents**
 * [Vision Document](Documents/Vision Document)
 
